@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Totohub.nl en .be</title>
+<meta name="claude:search" content="Voorbeeldwebsite voor de domeinen totohub.nl en totohub.be in de stijl van een sportwedsite: horizontale sportnavigatie, een schuivende promobanner en een invulbaar toto-formulier met dertien wedstrijden en 1-X-2 keuzes. Donker antraciet met kobaltblauw. Demo zonder inzetten; beide domeinen staan te koop.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111317;--pan:#1a1d23;--pan2:#252932;--line:#30353f;--ink:#f4f4f5;--mut:#a1a6b0;--blue:#3b6ef5;--acc:#3b6ef5;--acc-ink:#fff;--sale-bg:#3b6ef5;--sale-ink:#fff;--sale-card:#111317;--sale-card-ink:#f4f4f5;--foot-bg:#0a0b0d;--idea-bg:#16191e;--idea-card:#22262e;--idea-h:#8fb0ff}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}body{margin:0;overflow-x:clip}img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+button,input,select,textarea{font:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.fs{background:var(--acc);color:var(--acc-ink);text-align:center;padding:8px 16px;font-weight:600;font-size:15px}.fs a{color:inherit}
+.sale{background:var(--sale-bg);color:var(--sale-ink);padding:clamp(40px,6vw,80px) 0}
+.sale .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.sale h2{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 16px}.sale p{max-width:60ch}
+.sale ul{padding:0;list-style:none;margin:20px 0;display:grid;gap:10px}.sale li{padding-left:22px;position:relative}.sale li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.sale form{display:grid;gap:14px;background:var(--sale-card);color:var(--sale-card-ink);padding:clamp(18px,3vw,28px);border-radius:14px;box-shadow:0 20px 50px #0003}
+.sale form h3{margin:0;font-size:22px}.sale label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.sale input,.sale textarea{font-size:16px;padding:11px 12px;border:1px solid #8886;border-radius:8px;background:#fff;color:#111;min-height:44px;width:100%}
+.sale .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.sale button{min-height:48px;border:0;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:16px;cursor:pointer;padding:0 18px}
+#bout{border-radius:10px;padding:14px;background:#8881;font-size:15px}#bout a{color:inherit;font-weight:700}#bout button{min-height:40px;margin-top:8px}
+.ideas{background:var(--idea-bg,var(--bg));color:var(--idea-ink,var(--ink));padding:clamp(40px,6vw,72px) 0}.ideas h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px}.ilead{margin:0 0 24px;max-width:60ch;opacity:.85}
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.igrid article{background:var(--idea-card,#8881);border-radius:14px;padding:20px}.igrid h3{margin:0 0 6px;font-size:19px;color:var(--idea-h,inherit)}.igrid p{margin:0;font-size:15.5px}
+.foot{background:var(--foot-bg,#111);color:var(--foot-ink,#ddd);padding:28px 0;font-size:14px}.foot p{margin:6px 0}.foot b{font-size:15px}
+.sale li::before{background:#fff}.sale form button{background:#3b6ef5}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Saira,system-ui,sans-serif}
+header{background:#08090b}
+.top{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-weight:800;font-size:28px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo i{font-style:normal;background:var(--blue);border-radius:6px;padding:0 7px}
+.tld{display:flex;background:var(--pan2);border-radius:99px;padding:3px}.tld button{background:none;border:0;color:var(--mut);font-weight:800;padding:6px 14px;border-radius:99px;cursor:pointer;min-height:36px}.tld button.on{background:#fff;color:#111}
+.hb{margin-left:auto;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:6px}
+.sn{background:#000;border-top:1px solid #1b1e24}
+.sn .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:6px}
+.sn a{flex:none;color:var(--mut);text-decoration:none;font-weight:600;padding:10px 14px;border-radius:6px;display:flex;align-items:center;gap:8px}.sn a.on{color:#fff;background:var(--pan2)}.sn a.on::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:18px 0 6px;scrollbar-width:none}
+.car>div{flex:0 0 min(100%,760px);scroll-snap-align:start;border-radius:14px;overflow:hidden;position:relative;min-height:240px;display:flex;align-items:flex-end}
+.car svg{position:absolute;inset:0;width:100%;height:100%}
+.car .tx{position:relative;padding:24px;max-width:440px}
+.car h1,.car h2{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0 0 8px;font-weight:800}
+.car p{margin:0 0 12px;font-weight:600}
+.car a{display:inline-block;background:#fff;color:#111;text-decoration:none;font-weight:800;padding:10px 16px;border-radius:6px}
+.cn{display:flex;gap:8px;justify-content:flex-end;margin-bottom:8px}.cn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--pan);color:#fff;font-size:20px;cursor:pointer}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;padding:12px 0 48px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--pan);border-radius:12px;overflow:hidden}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;background:var(--pan2);flex-wrap:wrap}
+.ch h2{margin:0;font-size:22px}.ch span{color:var(--mut);font-size:14px}
+.r{display:grid;grid-template-columns:28px minmax(0,1fr) repeat(3,46px);gap:8px;align-items:center;padding:8px 16px;border-top:1px solid var(--line)}
+.r .i{color:var(--mut);font-weight:800}.r .n{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r .n small{display:block;color:var(--mut);font-weight:400}
+.r button{height:44px;border-radius:6px;border:1px solid var(--line);background:var(--pan2);color:var(--ink);font-weight:800;cursor:pointer}
+.r button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.ft{display:flex;gap:10px;align-items:center;padding:14px 16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.ft b{font-size:20px}.ft .sp{flex:1}
+.ft button{min-height:44px;border-radius:6px;padding:0 14px;border:1px solid var(--line);background:var(--pan2);color:#fff;font-weight:700;cursor:pointer}
+.prog{height:6px;background:var(--pan2)}.prog i{display:block;height:100%;background:var(--blue);transition:width .2s}
+.side .card{padding:18px;margin-bottom:16px}.side h3{margin:0 0 10px;font-size:20px}
+.jp{font-size:44px;font-weight:800;line-height:1;color:#8fb0ff}
+.how{display:grid;gap:10px;margin:0;padding:0;list-style:none}.how li{display:grid;grid-template-columns:30px 1fr;gap:8px}.how b{background:var(--blue);border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-size:14px}
+.res{display:grid;gap:8px}.res div{display:flex;justify-content:space-between;gap:8px;font-size:15px;border-bottom:1px solid var(--line);padding-bottom:6px}.res b{color:#8fb0ff}
+.demo{font-size:13px;color:var(--mut)}
+</style></head><body>
+<div class="fs"><b>totohub.nl en totohub.be</b> zijn te koop · <a href="#te-koop">Doe een bod</a></div>
+<header><div class="wrap top">
+<a class="logo" href="#">toto<i>hub</i></a>
+<div class="tld" role="group" aria-label="Land"><button class="on" data-t="nl">.nl</button><button data-t="be">.be</button></div>
+<a class="hb" href="#te-koop">Domeinen kopen</a>
+</div>
+<div class="sn"><div class="wrap"><a class="on" href="#">Toto</a><a href="#">Voetbal</a><a href="#">Tennis</a><a href="#">Basketbal</a><a href="#">Wielrennen</a><a href="#">Darts</a><a href="#">IJshockey</a><a href="#">Uitslagen</a></div></div>
+</header>
+<main class="wrap">
+<div class="car" id="car">
+<div style="background:#1b3fae"><svg viewBox="0 0 760 260" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><rect width="760" height="260" fill="#1b3fae"/><circle cx="640" cy="120" r="170" fill="#2c57d8"/><circle cx="640" cy="120" r="110" fill="#3b6ef5"/><g transform="translate(600 70)"><rect x="0" y="0" width="110" height="140" rx="10" fill="#fff"/><g fill="#3b6ef5"><rect x="14" y="18" width="82" height="10" rx="3"/></g><g fill="#dfe6fb"><rect x="14" y="40" width="24" height="16" rx="3"/><rect x="43" y="40" width="24" height="16" rx="3"/><rect x="72" y="40" width="24" height="16" rx="3"/><rect x="14" y="62" width="24" height="16" rx="3"/><rect x="43" y="62" width="24" height="16" rx="3"/><rect x="72" y="62" width="24" height="16" rx="3"/><rect x="14" y="84" width="24" height="16" rx="3"/><rect x="43" y="84" width="24" height="16" rx="3"/><rect x="72" y="84" width="24" height="16" rx="3"/></g><g fill="#3b6ef5"><rect x="14" y="40" width="24" height="16" rx="3"/><rect x="72" y="62" width="24" height="16" rx="3"/><rect x="43" y="84" width="24" height="16" rx="3"/></g></g></svg><div class="tx"><h1>De toto van deze week staat klaar</h1><p>Dertien wedstrijden, één formulier. Hoeveel heb jij goed?</p><a href="#toto">Vul je formulier in</a></div></div>
+<div style="background:#0f5132"><svg viewBox="0 0 760 260" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><rect width="760" height="260" fill="#0f5132"/><g fill="#14683f"><rect x="420" y="0" width="60" height="260"/><rect x="540" y="0" width="60" height="260"/><rect x="660" y="0" width="60" height="260"/></g><circle cx="610" cy="140" r="60" fill="none" stroke="#e8fff1" stroke-width="4" opacity=".7"/><ellipse cx="610" cy="232" rx="40" ry="8" fill="#0006"/><circle cx="610" cy="200" r="30" fill="#fff"/><path d="M610 186l11 8-4 13h-14l-4-13z" fill="#111"/></svg><div class="tx"><h2>Nederland en België, één hub</h2><p>Uitslagen, standen en toto voor beide competities.</p><a href="#te-koop">.nl en .be overnemen</a></div></div>
+<div style="background:#4a1d6b"><svg viewBox="0 0 760 260" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><rect width="760" height="260" fill="#4a1d6b"/><g transform="translate(560 40)"><path d="M0 0h120v40a60 60 0 0 1-120 0z" fill="#f2c94c"/><path d="M0 10h-26a26 26 0 0 0 26 40M120 10h26a26 26 0 0 1-26 40" fill="none" stroke="#f2c94c" stroke-width="10"/><rect x="48" y="100" width="24" height="40" fill="#d4a82e"/><rect x="20" y="140" width="80" height="22" rx="4" fill="#f2c94c"/></g></svg><div class="tx"><h2>Poules met vrienden</h2><p>Maak een eigen poule en volg de stand live.</p><a href="#toto">Bekijk het formulier</a></div></div>
+</div>
+<div class="cn"><button id="pv" aria-label="Vorige">‹</button><button id="nx" aria-label="Volgende">›</button></div>
+<div class="grid">
+<section class="card" id="toto">
+<div class="ch"><h2>Toto-formulier ronde 18</h2><span id="cnt">0 van 13 ingevuld</span></div>
+<div class="prog"><i id="pg" style="width:0"></i></div>
+<div id="rows"></div>
+<div class="ft"><button id="rnd">Willekeurig invullen</button><button id="clr">Wissen</button><span class="sp"></span><span class="demo">Demo, er wordt niets ingezet</span></div>
+</section>
+<aside class="side">
+<div class="card"><h3>Pot deze ronde</h3><div class="jp">€ 84.250</div><p class="demo">Voorbeeldbedrag. 13 goed wint de pot.</p></div>
+<div class="card"><h3>Zo werkt toto</h3><ul class="how"><li><b>1</b><span>Kies per wedstrijd: thuis wint (1), gelijk (X) of uit wint (2).</span></li><li><b>2</b><span>Lever je formulier in voor de eerste aftrap.</span></li><li><b>3</b><span>Hoe meer goed, hoe hoger je in de prijzen valt.</span></li></ul></div>
+<div class="card"><h3>Uitslag vorige ronde</h3><div class="res"><div><span>13 goed</span><b>geen winnaar</b></div><div><span>12 goed</span><b>€ 3.410</b></div><div><span>11 goed</span><b>€ 162</b></div><div><span>10 goed</span><b>€ 14</b></div></div><p class="demo">Voorbeelduitslag.</p></div>
+</aside>
+</div>
+</main>
+<section class="ideas" id="ideeen"><div class="wrap"><h2>Wat kun je met totohub.nl?</h2><p class="ilead">Een paar ideeën voor de nieuwe eigenaar. De naam is direct bruikbaar en makkelijk te onthouden.</p><div class="igrid"><article><h3>Toto-platform voor NL en BE</h3><p>Twee landen met één merk: een sterke basis voor een Benelux-aanbieder.</p></article><article><h3>Poule-app</h3><p>Een hub waar vrienden, kantoren en clubs hun eigen voetbalpoules beheren.</p></article><article><h3>Uitslagen en statistieken</h3><p>Een datasite met uitslagen, standen en toto-statistieken.</p></article><article><h3>Affiliate-hub</h3><p>Een vergelijkingssite die bezoekers naar vergunde aanbieders stuurt.</p></article></div></div></section><section class="sale" id="te-koop"><div class="wrap"><div>
+<h2>totohub.nl en totohub.be zijn te koop</h2>
+<p>Deze site laat zien wat je met deze naam kunt bouwen. De eigenaar verkoopt het domein, en deze startsite kan er op verzoek bij.</p>
+<ul><li>Domein: <b>totohub.nl</b></li><li>Overdracht via een escrowdienst is mogelijk</li><li>Prijs op aanvraag, serieuze biedingen zijn welkom</li></ul>
+<p>Liever direct mailen? <b class="mailtxt">verkoop@totohub.nl</b></p></div>
+<form id="bidform"><h3>Doe een bod</h3>
+<div class="row2"><label for="bn">Naam<input id="bn" name="bn" required autocomplete="name"></label>
+<label for="bm">E-mail<input id="bm" name="bm" type="email" required autocomplete="email"></label></div>
+<label for="bb">Je bod in euro<input id="bb" name="bb" inputmode="numeric" placeholder="bijv. 5000"></label>
+<label for="bt">Bericht<textarea id="bt" name="bt" rows="3" placeholder="Waar wil je de naam voor gebruiken?"></textarea></label>
+<button type="submit">Bod klaarzetten</button>
+<div id="bout" hidden></div></form></div></section>
+<footer class="foot"><div class="wrap"><p><b>Wat kost gokken? Stop op tijd. 18+ · Gokken kan verslavend zijn. Speel met mate.</b></p><p>Demonstratiesite: hier worden geen loten verkocht en geen weddenschappen aangenomen. Alle bedragen, wedstrijden en uitslagen zijn voorbeelden. totohub.nl is niet verbonden met een bestaande loterij of kansspelaanbieder.</p><p>© 2026 totohub.nl · <a href="#te-koop" style="color:inherit">Dit domein is te koop</a></p></div></footer>
+<script>{
+const NL=[['Amsterdam','Rotterdam'],['Eindhoven','Utrecht'],['Zwolle','Groningen'],['Arnhem','Nijmegen'],['Heerenveen','Enschede'],['Tilburg','Breda'],['Almere','Den Haag'],['Alkmaar','Haarlem'],['Deventer','Apeldoorn'],['Maastricht','Venlo'],['Leeuwarden','Emmen'],['Sittard','Roermond'],['Leiden','Delft']];
+const BE=[['Brugge','Gent'],['Antwerpen','Mechelen'],['Luik','Charleroi'],['Genk','Hasselt'],['Leuven','Brussel'],['Kortrijk','Oostende'],['Namen','Bergen'],['Aalst','Lier'],['Sint-Truiden','Tongeren'],['Waregem','Roeselare'],['Beveren','Lokeren'],['Eupen','Verviers'],['Turnhout','Geel']];
+let land='nl',pick={};
+const draw=()=>{const M=land==='nl'?NL:BE;document.getElementById('rows').innerHTML=M.map((m,i)=>`<div class="r"><span class="i">${i+1}</span><div class="n">${m[0]} – ${m[1]}<small>za ${['14:30','16:45','18:45','20:00','21:00'][i%5]}</small></div>${['1','X','2'].map(p=>`<button data-i="${i}" data-p="${p}" class="${pick[i]===p?'on':''}" aria-label="Wedstrijd ${i+1} keuze ${p}">${p}</button>`).join('')}</div>`).join('');
+const n=Object.keys(pick).length;document.getElementById('cnt').textContent=n+' van 13 ingevuld';document.getElementById('pg').style.width=(n/13*100)+'%'};
+document.getElementById('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.i;pick[i]===b.dataset.p?delete pick[i]:pick[i]=b.dataset.p;draw()});
+document.getElementById('rnd').onclick=()=>{for(let i=0;i<13;i++)pick[i]='1X2'[Math.floor(Math.random()*3)];draw()};
+document.getElementById('clr').onclick=()=>{pick={};draw()};
+document.querySelectorAll('.tld button').forEach(b=>b.onclick=()=>{land=b.dataset.t;pick={};document.querySelectorAll('.tld button').forEach(x=>x.classList.toggle('on',x===b));draw()});
+pick={0:'1',1:'1',2:'X',3:'2',4:'1'};draw();
+const car=document.getElementById('car'),go=d=>car.scrollBy({left:d*car.firstElementChild.offsetWidth,behavior:'smooth'});
+document.getElementById('pv').onclick=()=>go(-1);document.getElementById('nx').onclick=()=>go(1);
+car.tabIndex=0;car.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+}</script>
+<script>{const MAIL="verkoop@totohub.nl",DOM="totohub.nl",f=document.getElementById('bidform'),o=document.getElementById('bout');
+f.addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i).value.trim();
+const body='Naam: '+g('bn')+'\nE-mail: '+g('bm')+'\nBod: € '+g('bb')+'\n\n'+g('bt');
+const url='mailto:'+MAIL+'?subject='+encodeURIComponent('Bod op '+DOM)+'&body='+encodeURIComponent(body);
+o.hidden=false;o.textContent='';const p=document.createElement('p');p.style.margin='0';p.append('Je bod staat klaar, maar is nog niet verstuurd. ');
+const a=document.createElement('a');a.href=url;a.textContent='Open in je mailprogramma';p.append(a,' of stuur het zelf naar '+MAIL+'.');
+const c=document.createElement('button');c.type='button';c.textContent='Kopieer bericht';c.onclick=()=>{navigator.clipboard.writeText(body).then(()=>c.textContent='Gekopieerd',()=>c.textContent='Kopiëren lukte niet')};o.append(p,c)})}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
